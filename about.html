@@ -1,13 +1,16 @@
 <!doctype html>
 <html lang="sv">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="/src/scss/main.scss">
-    <title>Om webbplatsen</title>
-  </head>
-  <body>
-   <header class="site-header">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/src/scss/main.scss">
+  <link rel="icon" type="image/png" href="faviconF_PNG48x48.png">
+  <title>Om webbplatsen</title>
+</head>
+
+<body>
+  <header class="site-header">
     <div class="container header-inner">
       <h1 class="site-brand">Mitt digitala CV</h1>
       <nav class="site-nav">
@@ -18,84 +21,103 @@
     </div>
   </header>
 
-    <main class="page-main container">
-      <section class="about-section">
+  <main class="page-main container">
+    <section class="about-section">
       <h2 class="page-title">Om webbplatsen</h2>
 
       <p class="intro-text">
-        Detta är en webbapplikation som har skapats som en del av laboration 2 i kursen Backendbaserad webbutveckling.
-        Syftet med uppgiften har varit att skapa en fristående frontend med HTML, CSS och JavaScript som
-        kommunicerar med en egen REST-baserad webbtjänst via Fetch API.
+        Detta är en webbapplikation skapad som en del av laboration 3 i kursen Backendbaserad webbutveckling.
+        Uppgiften bygger vidare på föregående laboration, men med en viktig skillnad: istället för en relationsdatabas
+        används här en NoSQL-databas (MongoDB).
       </p>
-      </section>
+    </section>
 
-      <section class="about-section">
-        <h2 class="section-title">Syfte</h2>
-        <p class="section-text">
-          Webbplatsens syfte är att visa, lägga till, uppdatera och ta bort arbetserfarenheter i ett CV.
-          Informationen hämtas från en separat backend/webbtjänst och presenteras på webbplatsen i ett
-          användarvänligt gränssnitt. På så sätt har jag fått öva på hur frontend och backend samverkar
-          i en modern webbapplikation.
-        </p>
-      </section>
+    <section class="about-section">
+      <h2 class="section-title">Syfte</h2>
+      <p class="section-text">
+        Syftet med webbplatsen är att visa, lägga till, uppdatera och ta bort arbetserfarenheter i ett CV.
+        Frontenden är fristående och kommunicerar med en egen REST-baserad webbtjänst via Fetch API,
+        vilket ger en tydlig bild av hur frontend och backend samverkar i en modern webbapplikation.
+      </p>
+    </section>
 
-      <section class="about-section">
-        <h2 class="section-title">Funktionalitet</h2>
-        <p class="section-text">
-          På startsidan visas alla sparade arbetserfarenheter som hämtas från webbtjänsten med ett GET-anrop.
-          Det finns även möjlighet att lägga till nya poster via ett formulär, redigera befintliga poster
-          samt ta bort poster från databasen. Webbplatsen använder alltså flera delar av CRUD:
-          läsa, skapa, uppdatera och radera data.
-        </p>
-        <p class="section-text">
-          Innan formulär skickas valideras användarens inmatning med JavaScript. Om något är fel visas
-          tydliga felmeddelanden direkt på sidan, och felaktiga fält markeras för att göra det lättare
-          för användaren att se vad som behöver rättas.
-        </p>
-      </section>
+    <section class="about-section">
+      <h2 class="section-title">Funktionalitet</h2>
+      <p class="section-text">
+        På startsidan visas alla sparade arbetserfarenheter som hämtas från webbtjänsten med ett GET-anrop.
+        Användaren kan även lägga till nya poster via ett formulär, redigera befintliga poster samt ta bort poster.
+        Webbplatsen använder därmed samtliga delar av CRUD: skapa, läsa, uppdatera och radera data.
+      </p>
+      <p class="section-text">
+        Innan formulär skickas valideras all inmatning med JavaScript. Vid fel visas tydliga meddelanden
+        och fälten markeras, vilket gör det enkelt att förstå vad som behöver korrigeras.
+      </p>
+    </section>
 
-      <section class="about-section">
-        <h2 class="section-title">Teknik</h2>
-        <p class="section-text">
-          Frontend-delen är byggd med HTML, CSS och JavaScript. För att kommunicera med webbtjänsten används
-          Fetch API. Backend-delen är byggd med Node.js och Express, och data lagras i relationsdatabasen PostgreSQL.
-        </p>
-        <p class="section-text">
-          Webbplatsen är uppdelad i flera undersidor och JavaScript-koden är strukturerad i separata filer
-          för att hantera hämtning av data, tillägg av nya poster och redigering av befintliga poster.
-        </p>
-      </section>
+    <section class="about-section">
+      <h2 class="section-title">Teknik</h2>
+      <p class="section-text">
+        Frontend-delen är byggd med HTML, SCSS och JavaScript. För att kommunicera med webbtjänsten används Fetch API.
+        Backend är byggd med Node.js och Express, och datan lagras i MongoDB med hjälp av Mongoose.
+      </p>
+      <p class="section-text">
+        Denna laboration bygger direkt vidare på föregående laboration, där en motsvarande lösning skapades med
+        PostgreSQL.
+        Stora delar av både frontend och backend har återanvänts, vilket gjort det möjligt att fokusera på att byta ut
+        databasen och anpassa datalagret till MongoDB.
+      </p>
+      <p class="section-text">
+        Eftersom mycket av grundstrukturen redan fanns på plats kunde mer tid istället läggas på förbättringar,
+        till exempel att strukturera upp stylingen med variabler, något som inte prioriterades i tidigare laboration.
+      </p>
+    </section>
 
-      <section class="about-section">
-        <h2 class="section-title">Databas och webbtjänst</h2>
-        <p class="section-text">
-          Den bakomliggande webbtjänsten är REST-baserad och returnerar data i JSON-format. Varje post
-          innehåller information om arbetserfarenhet, till exempel företagsnamn, jobbtitel, plats,
-          startdatum, slutdatum och beskrivning. Webbtjänsten hanterar anrop med bland annat GET, POST,
-          PUT och DELETE.
-        </p>
-      </section>
+    <section class="about-section">
+      <h2 class="section-title">Databas och webbtjänst</h2>
+      <p class="section-text">
+        Webbtjänsten är REST-baserad och returnerar data i JSON-format. Varje post innehåller information
+        om en arbetserfarenhet, till exempel företagsnamn, jobbtitel, plats, startdatum, slutdatum och beskrivning.
+        API:et hanterar anrop med GET, POST, PUT och DELETE.
+      </p>
+      <p class="section-text">
+        Jämfört med föregående laboration, där PostgreSQL användes, har denna version byggts med MongoDB.
+        Det innebär att datamodellen definieras via ett schema i Mongoose istället för SQL-tabeller,
+        men i övrigt så har övergången gått förvånansvärt smidigt.
+      </p>
+    </section>
 
-      <section class="about-section">
-        <h2 class="section-title">Slutsatser</h2>
-        <p class="section-text">
-          Genom uppgiften har jag fått en bättre förståelse för hur en frontend-applikation kan konsumera
-          en webbtjänst och hur dataflödet fungerar mellan klient, server och databas. Jag har också fått
-          öva på att arbeta med Fetch API, formulärhantering, validering och felhantering i JavaScript.
-        </p>
-        <p class="section-text">
-          En viktig lärdom från arbetet är hur stor betydelse tydlig validering och användarvänliga
-          felmeddelanden har för upplevelsen i ett formulär. Jag har även fått bättre förståelse för hur
-          CRUD-operationer används i praktiken och hur en applikation kan struktureras upp i mindre delar
-          för att bli enklare att underhålla.
-        </p>
-      </section>
-    </main>
+    <section class="about-section">
+      <h2 class="section-title">Slutsatser</h2>
+      <p class="section-text">
+        Denna laboration kändes enklare än den föregående, främst eftersom den till stor del bygger på
+        samma grund som redan skapats i laboration 2. I praktiken innebar arbetet att byta ut databasen och anpassa
+        vissa delar av backend, medan övrig kod i stor utsträckning kunde återanvändas.
+      </p>
+      <p class="section-text">
+        Särskilt i frontend-delen var övergången väldigt smidig. Eftersom kommunikationen sker via API-anrop
+        behövde i princip endast URL:er och vissa mindre detaljer justeras, vilket tydligt visar hur löst kopplade
+        frontend och backend kan vara i en sådan här lösning.
+      </p>
+      <p class="section-text">
+        Den största utmaningen i detta moment var att installera och konfigurera MongoDB lokalt,
+        vilket krävde en del felsökning innan allt fungerade som det skulle. I den färdiga lösningen
+        används dock MongoDB Atlas, vilket gjorde det enklare att arbeta vidare och koppla
+        samman applikationen med en extern databas. När allt väl var på plats gick arbetet
+        betydligt snabbare, då mycket av logiken redan var bekant.
+      </p>
+      <p class="section-text">
+        Sammanfattningsvis har uppgiften gett en tydlig förståelse för hur en applikation kan byggas upp på ett sätt
+        som gör det möjligt att återanvända stora delar av koden, samtidigt som enskilda tekniker – som databasen –
+        kan bytas ut utan att hela lösningen behöver göras om.
+      </p>
+    </section>
+  </main>
 
-    <footer class="site-footer">
+  <footer class="site-footer">
     <p>&copy; 2026</p>
     <p>Denna webbplats är skapad av Fredrika Stjernlöf som ett delmoment i kursen Backendbaserad webbutveckling,
       Mittuniversitetet i Sundsvall.</p>
   </footer>
-  </body>
+</body>
+
 </html>
