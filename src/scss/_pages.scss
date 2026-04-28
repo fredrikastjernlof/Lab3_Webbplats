@@ -1,3 +1,5 @@
+@use "variables" as *;
+
 .cv-main-layout {
     padding-top: 2rem;
 }
@@ -6,27 +8,27 @@
     max-width: 1000px;
     margin: 0 auto;
     padding: 2rem;
-    background: #ffffff;
-    border: 1px solid #d8d2c8;
-    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.08);
+    background: $color-surface;
+    border: 1px solid $color-border;
+    box-shadow: $shadow-medium;
 }
 
 .cv-hero {
     padding-bottom: 1.5rem;
     margin-bottom: 2rem;
-    border-bottom: 2px solid #d8d2c8;
+    border-bottom: 2px solid $color-border;
 }
 
 .cv-name {
     margin-bottom: 0.35rem;
     font-size: 2.6rem;
-    color: #1f1f1f;
+    color: $color-text;
 }
 
 .cv-title {
     margin-bottom: 0;
     font-size: 1.1rem;
-    color: #6a645c;
+    color: $color-text-soft;
 }
 
 .cv-content {
@@ -37,7 +39,7 @@
 
 .cv-sidebar {
     padding-right: 1.5rem;
-    border-right: 1px solid #e8e1d6;
+    border-right: 1px solid $color-border-soft;
 }
 
 .cv-block {
@@ -50,7 +52,7 @@
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.08em;
-    color: #5a534a;
+    color: $color-accent-dark;
 }
 
 .cv-text-group {
@@ -61,7 +63,7 @@
 
 .cv-text {
     margin-bottom: 0;
-    color: #3f3a34;
+    color: $color-text-soft;
 }
 
 .cv-education-list {
@@ -85,7 +87,7 @@
     width: 10px;
     height: 10px;
     border-radius: 50%;
-    background: #8d816f;
+    background: $color-accent;
 }
 
 .cv-education-item::after {
@@ -95,19 +97,19 @@
     top: 1.2rem;
     width: 2px;
     height: calc(100% - 1.5rem);
-    background: #cfc7bb;
+    background: $color-border;
 }
 
 .cv-education-subtext {
     margin-bottom: 0.2rem;
     font-size: 0.9rem;
-    color: #6a645c;
+    color: $color-text-soft;
 }
 
 .cv-education-date {
     margin-bottom: 0;
     font-size: 0.85rem;
-    color: #6f6b65;
+    color: $color-text-soft;
 }
 
 .cv-experience-section {
@@ -121,27 +123,27 @@
 .intro-text {
     max-width: 75ch;
     margin-bottom: 2rem;
-    color: #48443d;
+    color: $color-text-soft;
 }
 
 .about-section {
     max-width: 900px;
     margin-bottom: 1.5rem;
     padding: 1.5rem;
-    background: #ffffff;
-    border: 1px solid #d8d2c8;
-    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
+    background: $color-surface;
+    border: 1px solid $color-border;
+    box-shadow: $shadow-soft;
 }
 
 .section-title {
     margin-bottom: 0.9rem;
     font-size: 1.2rem;
-    color: #2b2b2b;
+    color: $color-text;
 }
 
 .section-text {
     max-width: 75ch;
-    color: #48443d;
+    color: $color-text-soft;
 }
 
 @media (max-width: 900px) {
@@ -153,7 +155,7 @@
         padding-right: 0;
         padding-bottom: 1.5rem;
         border-right: none;
-        border-bottom: 1px solid #e8e1d6;
+        border-bottom: 1px solid $color-border-soft;
     }
 }
 

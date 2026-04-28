@@ -1,11 +1,13 @@
+@use "variables" as *;
+
 .container {
   width: min(100% - 2rem, 900px);
   margin: 0 auto;
 }
 
 .site-header {
-  background: #f7f4ee;
-  border-bottom: 1px solid #d8d2c8;
+  background: $color-surface-soft;
+  border-bottom: 1px solid $color-border;
   padding: 1.25rem 0;
 }
 
@@ -19,7 +21,7 @@
   margin-bottom: 0.75rem;
   font-size: 1.9rem;
   font-weight: 700;
-  color: #2b2b2b;
+  color: $color-text;
 }
 
 .site-nav {
@@ -31,45 +33,45 @@
 .site-nav-link {
   text-decoration: none;
   padding: 0.45rem 0.8rem;
-  border: 1px solid #d8d2c8;
-  background: #ffffff;
+  border: 1px solid $color-border;
+  background: $color-surface;
   transition: background-color 0.2s ease, border-color 0.2s ease;
 }
 
 .site-nav-link.current {
-  background: #e8e1d6;
-  border-color: #bfb6a8;
+  background: $color-accent-soft;
+  border-color: $color-accent;
   font-weight: 600;
 }
 
 .site-nav-link:hover,
 .site-nav-link:focus {
-  background: #efe8dc;
-  border-color: #bfb6a8;
+  background: $color-accent-soft;
+  border-color: $color-accent;
 }
 
 @media (max-width: 768px) {
-    .header-inner {
-        align-items: center;
-        text-align: center;
-    }
+  .header-inner {
+    align-items: center;
+    text-align: center;
+  }
 
-    .site-brand {
-        margin-bottom: 1rem;
-    }
+  .site-brand {
+    margin-bottom: 1rem;
+  }
 
-    .site-nav {
-        flex-direction: column;
-        align-items: center;
-        gap: 0.75rem;
-        width: 100%;
-    }
+  .site-nav {
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+    width: 100%;
+  }
 
-    .site-nav-link {
-        width: 100%;
-        max-width: 260px;
-        text-align: center;
-    }
+  .site-nav-link {
+    width: 100%;
+    max-width: 260px;
+    text-align: center;
+  }
 }
 
 .page-main {
@@ -79,14 +81,14 @@
 .page-title {
   margin-bottom: 1.5rem;
   font-size: 2rem;
-  color: #2b2b2b;
+  color: $color-text;
 }
 
 .site-footer {
   margin-top: 2rem;
   padding: 1.25rem 0;
-  border-top: 1px solid #d8d2c8;
-  background: #f7f4ee;
+  border-top: 1px solid $color-border;
+  background: $color-surface-soft;
   text-align: center;
-  color: #5a564f;
+  color: $color-text-soft;
 }

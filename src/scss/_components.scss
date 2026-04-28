@@ -1,9 +1,11 @@
+@use "variables" as *;
+
 .work-form {
     max-width: 760px;
     padding: 1.5rem;
-    border: 1px solid #d8d2c8;
-    background: #ffffff;
-    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
+    border: 1px solid $color-border;
+    background: $color-surface;
+    box-shadow: $shadow-soft;
 }
 
 .form-div {
@@ -15,7 +17,7 @@
 
 .form-div label {
     font-weight: 600;
-    color: #333;
+    color: $color-text;
 }
 
 .form-div input[type="text"],
@@ -23,8 +25,8 @@
 .form-div textarea {
     width: 100%;
     padding: 0.75rem;
-    border: 1px solid #8f8b85;
-    background: #fffdf9;
+    border: 1px solid $color-border;
+    background: $color-surface-soft;
     box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.08);
 }
 
@@ -32,11 +34,11 @@
 .form-div input[type="date"]:focus,
 .form-div textarea:focus {
     outline: none;
-    border-color: #8d816f;
-    background: #ffffff;
+    border-color: $color-accent;
+    background: $color-surface;
     box-shadow:
         inset 0 1px 3px rgba(0, 0, 0, 0.08),
-        0 0 0 2px rgba(141, 129, 111, 0.15);
+        0 0 0 2px rgba(82, 121, 111, 0.18);
 }
 
 .checkbox-row {
@@ -60,9 +62,9 @@
 .work-form button[type="submit"] {
     display: inline-block;
     padding: 0.8rem 1.1rem;
-    border: 1px solid #5b5141;
-    background: #6c6354;
-    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.5);
+    border: 1px solid $color-accent-dark;
+    background: $color-accent;
+    box-shadow: $shadow-button;
     color: #ffffff;
     cursor: pointer;
     transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
@@ -72,16 +74,16 @@
 .form-submit-btn:focus,
 .work-form button[type="submit"]:hover,
 .work-form button[type="submit"]:focus {
-    background: #584d3a;
-    border-color: #4b4133;
+    background: $color-accent-dark;
+    border-color: $color-accent-dark;
     transform: translateY(-2px);
-    box-shadow: 0px 6px 10px rgba(0, 0, 0, 0.4);
+    box-shadow: $shadow-button-hover;
 }
 
 .form-submit-btn:active,
 .work-form button[type="submit"]:active {
     transform: translateY(1px);
-    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.4);
+    box-shadow: $shadow-button-active;
 }
 
 .form-message {
@@ -120,7 +122,7 @@
 
 .experience-item {
     padding: 1.2rem 0;
-    border-bottom: 1px solid #e8e1d6;
+    border-bottom: 1px solid $color-border-soft;
 }
 
 .experience-item h3 {
@@ -130,7 +132,7 @@
 
 .experience-item p {
     margin-bottom: 0.45rem;
-    color: #48443d;
+    color: $color-text-soft;
 }
 
 .edit-btn,
@@ -140,43 +142,43 @@
     margin-right: 1rem;
     padding: 0.55rem 0.85rem;
     text-decoration: none;
-    border: 1px solid #bfb6a8;
-    background: #f7f4ee;
-    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.5);
-    color: #2f2f2f;
+    border: 1px solid $color-border;
+    background: $color-surface-soft;
+    box-shadow: $shadow-button;
+    color: $color-text;
     cursor: pointer;
     transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
 }
 
 .delete-btn {
-    background: #d44035;
-    border-color: #b33c38;
+    background: $color-danger;
+    border-color: $color-danger-border;
     color: #fff;
 }
 
 .edit-btn:hover,
 .edit-btn:focus {
-    background: #efe8dc;
+    background: $color-accent-soft;
     transform: translateY(-2px);
-    box-shadow: 0px 6px 10px rgba(0, 0, 0, 0.4);
+    box-shadow: $shadow-button-hover;
 }
 
 .delete-btn:hover,
 .delete-btn:focus {
-    background: #ab241f;
-    border-color: #911d19;
+    background: $color-danger-dark;
+    border-color: $color-danger-dark;
     transform: translateY(-2px);
-    box-shadow: 0px 6px 10px rgba(0, 0, 0, 0.4);
+    box-shadow: $shadow-button-hover;
 }
 
 .edit-btn:active,
 .delete-btn:active {
     transform: translateY(1px);
-    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.4);
+    box-shadow: $shadow-button-active;
 }
 
 .empty-message {
     padding: 1rem 0;
     font-style: italic;
-    color: #6d675e;
+    color: $color-text-soft;
 }
