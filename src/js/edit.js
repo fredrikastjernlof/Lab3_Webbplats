@@ -1,6 +1,6 @@
 "use strict";
 
-const url = "https://lab2-webbtjanst.onrender.com/workexperience";
+const url = "https://lab3-webbtjanstnosql.onrender.com/workexperience";
 
 // Funktion som initierar edit-sidan
 export async function initEdit() {
@@ -38,7 +38,7 @@ export async function initEdit() {
     });
 
     try {
-        // Hämta specifik post från API
+        // Hämtar en specifik arbetserfarenhet från API via id
         const response = await fetch(`${url}/${id}`);
         const item = await response.json();
 
@@ -152,7 +152,7 @@ export async function initEdit() {
         }
 
         try {
-            // Skicka PUT-anrop för att uppdatera posten
+            // Skickar PUT-anrop till API för att uppdatera arbetserfarenheten
             await fetch(`${url}/${id}`, {
                 method: "PUT",
                 headers: {

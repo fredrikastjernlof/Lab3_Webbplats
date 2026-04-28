@@ -127,8 +127,8 @@ export function initAddForm() {
         }
 
         try {
-            // Lägg till POST i db
-            await fetch("https://lab2-webbtjanst.onrender.com/workexperience", {
+            // Skickar POST-anrop till API för att skapa ny arbetserfarenhet
+            await fetch("https://lab3-webbtjanstnosql.onrender.com/workexperience", {
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json"

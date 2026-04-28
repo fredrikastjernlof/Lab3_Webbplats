@@ -1,8 +1,8 @@
 "use strict"
 
-const url = "https://lab2-webbtjanst.onrender.com/workexperience";
+const url = "https://lab3-webbtjanstnosql.onrender.com/workexperience";
 
-// Gör Fetch-anrop som hämtar alla poster i databasen
+// Hämtar alla arbetserfarenheter från API (MongoDB)
 export async function getExperiences() {
     try {
         const response = await fetch(url);
@@ -46,14 +46,14 @@ export async function getExperiences() {
             desc.textContent = item.description;
 
             const editLink = document.createElement("a");
-            editLink.href = `edit.html?id=${item.id}`;
+            editLink.href = `edit.html?id=${item._id}`;
             editLink.classList.add("edit-btn");
             editLink.textContent = "Ändra";
 
             const deleteBtn = document.createElement("button");
             deleteBtn.type = "button";
             deleteBtn.classList.add("delete-btn");
-            deleteBtn.dataset.id = item.id;
+            deleteBtn.dataset.id = item._id;
             deleteBtn.textContent = "Ta bort";
 
             li.appendChild(title);
@@ -81,7 +81,7 @@ export async function getExperiences() {
     }
 }
 
-// Ta bort arbetserfarenheter från cv
+// Skickar DELETE-anrop för att ta bort en arbetserfarenhet via API
 async function deleteExperience(id) {
     try {
         await fetch(`${url}/${id}`, {
