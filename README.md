@@ -1,10 +1,11 @@
-# 📌 Laboration 2 – Webbplats som använder Fetch API (Frontend)
+# 📌 Laboration 3 – Webbplats som använder Fetch API (Frontend)
 
 ## 🧾 Beskrivning
 
-Detta repository innehåller del 2 av Laboration 2 i kursen Backend-baserad webbutveckling.
+Detta repository innehåller del 2 av Laboration 3 i kursen Backend-baserad webbutveckling.
 
-Uppgiften går ut på att skapa en webbapplikation som konsumerar webbtjänsten som skapades i del 1.
+Uppgiften bygger vidare på föregående laboration, där en liknande webbapplikation skapades.
+I denna version har samma grund återanvänts, men med en ny backend som använder MongoDB istället för en relationsdatabas.
 
 Webbplatsen visar arbetserfarenheter i ett CV-format och gör det möjligt att:
 - visa befintliga poster
@@ -75,7 +76,7 @@ Webbplatsen består av fyra undersidor:
 
 Webbplatsen kommunicerar med följande webbtjänst:
 
-[Öppna webbtjänst](https://lab2-webbtjanst.onrender.com/workexperience)
+[Öppna webbtjänst](https://lab3-webbtjanstnosql.onrender.com/workexperience)
 
 Följande metoder används:
 
@@ -109,6 +110,7 @@ Detta förbättrar användarupplevelsen och minskar risken för felaktig data.
 - Navigationen anpassas för mindre skärmar
 - Formulär har tydlig feedback vid interaktion
 - Knappar har hover- och active-effekter för bättre användarkänsla
+- I denna version har styling förbättrats genom att använda SCSS-variabler för färger och skuggor
 
 ---
 
@@ -117,7 +119,7 @@ Detta förbättrar användarupplevelsen och minskar risken för felaktig data.
 1. Klona repositoryt:
 
 ```bash
-git clone https://github.com/fredrikastjernlof/Lab2_Webbplats.git
+git clone https://github.com/fredrikastjernlof/Lab3_Webbplats.git
 ```
 
 2. Installera dependencies:
@@ -149,7 +151,7 @@ npm run preview
 
 Webbplatsen är publicerad via netlify:
 
-[Öppna webbplats](https://lab2webbplats.netlify.app)
+[Öppna webbplats](https://lab3webbplats.netlify.app)
 
 ---
 
@@ -157,15 +159,14 @@ Webbplatsen är publicerad via netlify:
 
 Backend-repository:
 
-[Öppna backend-repository](https://github.com/fredrikastjernlof/Lab2_Webbtjanst) 
+[Öppna backend-repository](https://github.com/fredrikastjernlof/Lab3_WebbtjanstNoSQL.git) 
 
 ---
 
 ## ✅🙌 Det här tar jag med mig från uppgiften
 
-- Jag har fått en mycket bättre förståelse för hur frontend och backend hänger ihop via ett REST API  
-- Jag har arbetat med Fetch API i praktiken och tränat på hur man hanterar olika typer av anrop  
-- Jag har fått tänka till mycket kring validering, särskilt hur viktigt det är att visa alla fel tydligt för användaren  
-- En viktig insikt har varit säkerhet, till exempel att använda `textContent` istället för `innerHTML` för att undvika injection-problem  
-- Jag har också blivit mer medveten om hur lätt det är att göra misstag, vilket gjort att jag arbetar mer noggrant och eftertänksamt med min kod 
-- Uppgiften har gett mig en bättre förståelse för hur man bygger upp en webbapplikation på ett strukturerat och hållbart sätt  
+- Denna laboration kändes enklare än den föregående, främst eftersom mycket av grundarbetet redan var gjort.
+- Jag har återanvänt stora delar av både frontend och struktur från Lab 2 vilket gjort att jag kunnat fokusera på att byta ut databasen. 
+- Övergången till MongoDB gick smidigt, särskilt i frontend där det i princip bara krävdes att uppdatera API-anrop.
+- Uppgiften har gett en bättre förståelse för hur man kan återanvända kod och bygga vidare på tidigare lösningar istället för att börja om från början - det var jätteskönt - om jag ska vara helt ärlig. 
+
